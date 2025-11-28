@@ -51,3 +51,15 @@ body {
 .hover\:text-accent-foreground:hover {
   color: hsl(var(--accent-foreground));
 }
+
+/* Pink button styles */
+button {
+  background-color: #ec4899 !important;
+  color: white !important;
+  border-color: #ec4899 !important;
+}
+
+button:hover {
+  background-color: #db2777 !important;
+  border-color: #db2777 !important;
+}
