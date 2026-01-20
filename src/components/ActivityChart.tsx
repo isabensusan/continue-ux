@@ -54,7 +54,7 @@ const data = [
 const ActivityChart = () => {
   return (
     <div className="bg-white rounded-lg shadow-sm border border-gray-200 p-5">
-      <h2 className="font-semibold mb-1">Activity (Last 14 Days)</h2>
+      <h2 className="text-xl font-semibold mb-1">Activity (Last 14 Days)</h2>
       <p className="text-sm text-gray-500 mb-6">Total runs per day from Nov 4 to Nov 17</p>
       
       <ResponsiveContainer width="100%" height={300}>
