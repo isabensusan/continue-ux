@@ -12,7 +12,7 @@ const ContentLayout = ({ title, children, actions }: ContentLayoutProps) => {
       <div className="p-3 sm:p-4 lg:p-6">
         <div className="flex items-center justify-between gap-4">
           <div className="flex items-center gap-2 mb-4">
-            <h1 className="text-xl font-semibold text-gray-900">{title}</h1>
+            <h1 className="text-2xl font-bold text-gray-900">{title}</h1>
           </div>
           {actions && <div>{actions}</div>}
         </div>

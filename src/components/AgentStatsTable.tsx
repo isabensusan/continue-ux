@@ -22,7 +22,7 @@ const agentStats: AgentStat[] = [
 const AgentStatsTable = () => {
   return (
     <div className="bg-white rounded-lg shadow-sm border border-gray-200 p-5">
-      <h2 className="font-semibold mb-6">Agent Statistics</h2>
+      <h2 className="text-xl font-semibold mb-6">Agent Statistics</h2>
       
       <div className="overflow-x-auto">
         <table className="w-full">
